@@ -2,243 +2,336 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Whittley Hightower | Data Analytics Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<title>Whittley Hightower | My Data Journey</title>
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #f4f7fb;
-      color: #253449;
-      line-height: 1.7;
-    }
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    header {
-      background: #172c45;
-      color: white;
-      padding: 65px 20px;
-      text-align: center;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f2eb;
+  color: #35443b;
+  line-height: 1.8;
+}
 
-    header h1 {
-      font-size: 42px;
-      margin-bottom: 10px;
-    }
+nav {
+  background: #263d32;
+  padding: 18px;
+  text-align: center;
+}
 
-    header h2 {
-      color: #9bc4ed;
-      font-size: 22px;
-      font-weight: normal;
-    }
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 13px;
+  font-size: 14px;
+}
 
-    header p {
-      margin-top: 15px;
-    }
+nav a:hover {
+  color: #c5d5bd;
+}
 
-    nav {
-      background: #243e5b;
-      padding: 15px;
-      text-align: center;
-    }
+.hero {
+  background: #e4e9df;
+  padding: 85px 20px;
+  text-align: center;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 12px;
-      font-weight: bold;
-    }
+.hero .intro {
+  color: #607665;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
 
-    main {
-      max-width: 950px;
-      margin: 35px auto;
-      padding: 0 20px;
-    }
+.hero h1 {
+  color: #263d32;
+  font-size: 46px;
+  margin: 12px 0;
+}
 
-    section {
-      background: white;
-      padding: 30px;
-      margin-bottom: 25px;
-      border-radius: 12px;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.05);
-    }
+.hero h2 {
+  color: #607665;
+  font-size: 21px;
+  font-weight: normal;
+}
 
-    h3 {
-      color: #1c4268;
-      font-size: 25px;
-      margin-bottom: 15px;
-    }
+.hero p {
+  max-width: 650px;
+  margin: 15px auto;
+}
 
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+main {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
 
-    .skills span {
-      background: #e6eff9;
-      color: #214d76;
-      padding: 9px 15px;
-      border-radius: 20px;
-      font-size: 14px;
-    }
+section {
+  background: #fff;
+  padding: 32px;
+  margin-bottom: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(40,55,45,.05);
+}
 
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 18px;
-    }
+h3 {
+  color: #314c3d;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
 
-    .project {
-      background: #f4f7fb;
-      padding: 20px;
-      border-radius: 10px;
-      border-left: 4px solid #477cae;
-    }
+.tag {
+  display: inline-block;
+  background: #e8eee5;
+  color: #405a48;
+  padding: 7px 14px;
+  border-radius: 20px;
+  margin: 5px;
+  font-size: 13px;
+}
 
-    .project h4 {
-      color: #1c4268;
-      margin-bottom: 8px;
-    }
+.learning {
+  color: #65766a;
+  font-size: 13px;
+}
 
-    .coming {
-      color: #477cae;
-      font-size: 13px;
-      font-weight: bold;
-    }
+.projects {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
 
-    a {
-      color: #326c9f;
-    }
+.project {
+  background: #f5f6f1;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e4e9df;
+}
 
-    footer {
-      background: #172c45;
-      color: white;
-      text-align: center;
-      padding: 25px;
-      margin-top: 40px;
-    }
+.project h4 {
+  color: #314c3d;
+  margin-bottom: 8px;
+}
 
-    footer a {
-      color: #9bc4ed;
-    }
-  </style>
+.status {
+  color: #66806b;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.contact a {
+  color: #526f59;
+}
+
+footer {
+  background: #263d32;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+footer p {
+  font-size: 13px;
+  margin: 5px;
+}
+
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  nav a {
+    margin: 0 6px;
+    font-size: 12px;
+  }
+
+  section {
+    padding: 23px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>Whittley Hightower</h1>
-    <h2>Aspiring Data Analyst</h2>
-    <p>Turning Data Into Meaningful Insights and Solutions</p>
-  </header>
+<nav>
+  <a href="#about">My Story</a>
+  <a href="#learning">What I'm Learning</a>
+  <a href="#projects">My Projects</a>
+  <a href="#contact">Say Hello</a>
+</nav>
 
-  <nav>
-    <a href="#about">About Me</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="hero">
+  <p class="intro">A New Chapter, A New Journey</p>
 
-  <main>
+  <h1>Hello, I'm Whittley.</h1>
 
-    <section id="about">
-      <h3>About Me</h3>
+  <h2>Healthcare Experience. A Growing Passion for Data.</h2>
+
+  <p>
+    Welcome to my little corner of the data world!
+    I'm building new skills, exploring what data can
+    do, and working toward a career in data analytics.
+  </p>
+</header>
+
+<main>
+
+<section id="about">
+  <h3>A Little About Me</h3>
+
+  <p>
+    My journey into data analytics started with my
+    experience in healthcare. While working in
+    hospitals and long-term care, I saw how important
+    accurate information and good documentation are
+    to the people making decisions every day.
+  </p>
+
+  <br>
+
+  <p>
+    Over time, I became curious about what happens
+    behind the information: how it's organized,
+    what it can tell us, and how it can be used to
+    solve problems. That curiosity led me to data
+    analytics.
+  </p>
+
+  <br>
+
+  <p>
+    I'm currently learning through Merit America's
+    Google Data Analytics coursework and building
+    my skills in Excel, SQL, and data analysis.
+    I'm still growing, exploring, and putting what
+    I learn into practice through projects.
+  </p>
+
+  <br>
+
+  <p>
+    My goal is to bring my healthcare experience
+    into the data field and build a career where
+    I can keep learning, solve problems, and make
+    a difference. This portfolio is where I'll
+    share that journey, one project at a time.
+  </p>
+</section>
+
+<section id="learning">
+  <h3>What I'm Learning</h3>
+
+  <p>
+    I'm building my foundation in data analytics
+    and exploring tools that help turn information
+    into something useful.
+  </p>
+
+  <div style="margin-top:15px">
+    <span class="tag">Microsoft Excel</span>
+    <span class="tag">SQL</span>
+    <span class="tag">Data Cleaning</span>
+    <span class="tag">Data Analysis</span>
+    <span class="tag">Data Visualization</span>
+    <span class="tag">Problem-Solving</span>
+    <span class="tag">Healthcare Data</span>
+  </div>
+
+  <p class="learning" style="margin-top:15px">
+    Currently developing these skills through
+    coursework and hands-on practice.
+  </p>
+</section>
+
+<section id="projects">
+  <h3>Things I'm Working On</h3>
+
+  <p>
+    Every project is an opportunity to learn
+    something new. Here's where I'll share my work
+    as I continue developing my skills.
+  </p>
+
+  <div class="projects">
+
+    <div class="project">
+      <h4>My SQL Project</h4>
       <p>
-        I'm passionate about using data to solve problems,
-        uncover meaningful insights, and help people make
-        informed decisions. My background in healthcare has
-        given me firsthand experience with patient records,
-        documentation, and the importance of accurate information.
+        Exploring databases, practicing queries,
+        and learning how to work with information.
       </p>
-      <br>
+      <span class="status">Coming Soon</span>
+    </div>
+
+    <div class="project">
+      <h4>My Capstone Project</h4>
       <p>
-        I'm currently developing my technical skills through
-        Merit America's Google Data Analytics coursework.
-        My goal is to combine my healthcare experience with
-        data analytics to build a career in healthcare data
-        analytics. I'm always looking for opportunities to
-        learn, grow, and turn information into meaningful solutions.
+        Bringing everything I've learned together
+        to work through a real-world data problem.
       </p>
-    </section>
+      <span class="status">Coming Soon</span>
+    </div>
 
-    <section id="skills">
-      <h3>Skills & Tools</h3>
-      <div class="skills">
-        <span>Microsoft Excel</span>
-        <span>SQL</span>
-        <span>Data Analysis</span>
-        <span>Data Cleaning</span>
-        <span>Data Visualization</span>
-        <span>Problem-Solving</span>
-        <span>Healthcare Documentation</span>
-        <span>Data Accuracy</span>
-      </div>
-    </section>
-
-    <section id="projects">
-      <h3>My Data Analytics Projects</h3>
-      <p>Explore my growing collection of data analytics work.</p>
-      <br>
-
-      <div class="projects">
-
-        <div class="project">
-          <h4>SQL Project</h4>
-          <p>Database queries and data analysis.</p>
-          <span class="coming">Coming Soon</span>
-        </div>
-
-        <div class="project">
-          <h4>Capstone Project</h4>
-          <p>Applying data analytics skills to a real-world problem.</p>
-          <span class="coming">Coming Soon</span>
-        </div>
-
-        <div class="project">
-          <h4>Excel Project</h4>
-          <p>Data organization, cleaning, and spreadsheet analysis.</p>
-          <span class="coming">Coming Soon</span>
-        </div>
-
-      </div>
-    </section>
-
-    <section id="contact">
-      <h3>Let's Connect</h3>
-      <p>I'm always interested in learning, networking,
-      and connecting with other data professionals.</p>
-      <br>
+    <div class="project">
+      <h4>My Excel Project</h4>
       <p>
-        Email:
-        <a href="mailto:whittleyhightower019@gmail.com">
-          whittleyhightower019@gmail.com
-        </a>
+        Practicing spreadsheet organization,
+        data cleaning, and analysis.
       </p>
-      <p>
-        GitHub:
-        <a href="https://github.com/whittleyjhightower-tech">
-          View My GitHub Profile
-        </a>
-      </p>
-      <p>
-        LinkedIn: Add your LinkedIn profile link here.
-      </p>
-    </section>
+      <span class="status">Coming Soon</span>
+    </div>
 
-  </main>
+  </div>
+</section>
 
-  <footer>
-    <p>© 2026 Whittley Hightower | Data Analytics Portfolio</p>
-    <p>Learning. Growing. Analyzing.</p>
-  </footer>
+<section id="contact" class="contact">
+  <h3>Let's Connect!</h3>
+
+  <p>
+    I'm always happy to connect with people who
+    enjoy learning, sharing ideas, and growing
+    in the world of data.
+  </p>
+
+  <br>
+
+  <p>
+    Email:
+    <a href="mailto:whittleyhightower019@gmail.com">
+      whittleyhightower019@gmail.com
+    </a>
+  </p>
+
+  <p>
+    GitHub:
+    <a href="https://github.com/whittleyjhightower-tech">
+      View my GitHub
+    </a>
+  </p>
+
+  <p>
+    LinkedIn: Add your profile link here.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <p>Made with curiosity and a willingness to learn.</p>
+  <p>Whittley Hightower | Data Analytics Journey</p>
+</footer>
 
 </body>
 </html>
-
